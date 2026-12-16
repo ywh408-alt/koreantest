@@ -477,20 +477,22 @@
     /*************************************************************************
      * 2. 2022 개정 교육과정 성취기준 & 내장 직무·기초 어휘 사전
      *************************************************************************/
-    const DEFAULT_MATH_CURRICULUM_CSV = `학교급,과목,성취기준코드,성취기준내용,해설및선수성취기준,핵심키워드
-고등학교,기본수학1,[10기수1-01-01],다항식의 사칙연산의 원리를 이해하고 그 계산을 할 수 있다.,[9수02-01] 문자의 사용과 일차식의 계산을 바탕으로 다항식의 덧셈·뺄셈·곱셈 원리를 직무 공식 변형에 적용한다.,다항식|관계식|공식|변형|계산|전압|전류
-고등학교,기본수학1,[10기수1-02-02],이차방정식의 풀이 원리를 이해하고 실생활 및 직무 문제를 해결할 수 있다.,[9수02-05] 제곱근과 인수분해를 이용한 이차방정식 풀이를 통해 속력·제동거리 등 이차 관계식의 해를 구한다.,이차방정식|제동거리|속력|제곱|제곱근|인수분해
-고등학교,기본수학1,[10기수1-03-01],정비례와 반비례 관계의 수리적 의미를 이해하고 직무 현상의 관계식을 세울 수 있다.,[7수03-02] 두 양의 곱이 일정한 반비례와 비가 일정한 정비례를 구분하여 기어비·회전수·옴의 법칙·전선 저항에 적용한다.,비례|반비례|정비례|기어비|잇수|회전수|RPM|옴의 법칙|전류|저항|축척|이송속도
-고등학교,기본수학2,[10기수2-01-02],유리식의 뜻과 성질을 이해하고 간단한 유리식의 사칙연산을 할 수 있다.,[7수01-04] 분수의 통분과 약분 및 역수 개념을 바탕으로 병렬 합성 저항과 단위 환산 문제를 해결한다.,유리식|분수식|병렬|합성 저항|역수|약분|통분|단위 환산
-고등학교,공통수학1,[10공수1-01-01],다항식의 연산과 나머지정리를 이해하고 관계식의 변형에 활용할 수 있다.,[9수02-02] 다항식의 곱셈과 나눗셈 원리를 이해하고 절삭속도·농도·잔량 백분율 관계식을 변형하여 미지수를 구한다.,다항식|절삭속도|주축|회전수|농도|부동액|백분율|잔량|SOC
-고등학교,공통수학1,[10공수1-02-02],이차방정식의 판별식과 근과 계수의 관계를 이해하고 실생활 문제를 해결할 수 있다.,[9수02-05] 이차방정식의 양의 해 선택 조건을 이해하고 제동거리와 안전 속력 산출에 적용한다.,이차방정식|제동거리|속력|제곱|해
-고등학교,공통수학2,[10공수2-01-03],유리함수의 그래프와 유리식의 연산을 이해하고 비례 배분 문제를 해결할 수 있다.,[7수01-04] 유리수의 사칙연산과 분수식의 역수 변환을 통해 병렬 회로 합성 저항 및 비율 문제를 해결한다.,유리식|병렬|합성 저항|역수|비례|농도
-중학교,중학교 수학,[9수02-05],이차방정식을 풀 수 있고 이를 활용하여 문제를 해결할 수 있다.,(선수 성취기준) 분수 계수를 정수로 고친 뒤 제곱근 또는 인수분해로 이차방정식의 해를 구한다.,이차방정식|제곱근|인수분해|제동거리
-중학교,중학교 수학,[7수03-02],정비례와 반비례 관계를 이해하고 그 관계를 식으로 나타낼 수 있다.,(선수 성취기준) 기어 잇수와 회전수처럼 곱이 일정한 반비례와 길이와 저항처럼 비가 일정한 정비례를 식으로 세운다.,정비례|반비례|기어비|회전수|축척|저항
-중학교,중학교 수학,[7수01-04],유리수의 사칙계산 원리를 이해하고 그 계산을 할 수 있다.,(선수 성취기준) 분모가 다른 분수의 통분·약분과 분수식의 역수 변환 및 백분율(%) 소수 변환 계산을 수행한다.,유리수|분수|약분|역수|백분율|농도|단위 환산
-초등학교,초등학교 수학,[6수04-02],비례식을 알고 그 성질을 이해하며 간단한 비례식을 풀 수 있다.,(선수 성취기준) 축척 1:5 도면 치수나 mm↔m 단위 환산에서 외항의 곱과 내항의 곱이 같음을 이용한다.,비례식|축척|단위 환산|mm|m`;
+    const DEFAULT_MATH_CURRICULUM_CSV = `학교급,과목,영역,성취기준코드,성취기준내용,성취기준해설및고려사항,핵심키워드
+고등학교,기본수학1,다항식,[10기수1-01-01],다항식의 사칙연산의 원리를 이해하고 그 계산을 할 수 있다.,[9수02-01] 문자의 사용과 일차식의 계산을 바탕으로 다항식의 덧셈·뺄셈·곱셈 원리를 직무 공식 변형에 적용한다.,다항식|관계식|공식|변형|계산|전압|전류
+고등학교,기본수학1,방정식과 부등식,[10기수1-02-02],이차방정식의 풀이 원리를 이해하고 실생활 및 직무 문제를 해결할 수 있다.,[9수02-05] 제곱근과 인수분해를 이용한 이차방정식 풀이를 통해 속력·제동거리 등 이차 관계식의 해를 구한다.,이차방정식|제동거리|속력|제곱|제곱근|인수분해
+고등학교,기본수학1,함수,[10기수1-03-01],정비례와 반비례 관계의 수리적 의미를 이해하고 직무 현상의 관계식을 세울 수 있다.,[7수03-02] 두 양의 곱이 일정한 반비례와 비가 일정한 정비례를 구분하여 기어비·회전수·옴의 법칙·전선 저항에 적용한다.,비례|반비례|정비례|기어비|잇수|회전수|RPM|옴의 법칙|전류|저항|축척|이송속도
+고등학교,기본수학2,함수와 그래프,[10기수2-01-02],유리식의 뜻과 성질을 이해하고 간단한 유리식의 사칙연산을 할 수 있다.,[7수01-04] 분수의 통분과 약분 및 역수 개념을 바탕으로 병렬 합성 저항과 단위 환산 문제를 해결한다.,유리식|분수식|병렬|합성 저항|역수|약분|통분|단위 환산
+고등학교,공통수학1,다항식,[10공수1-01-01],다항식의 연산과 나머지정리를 이해하고 관계식의 변형에 활용할 수 있다.,[9수02-02] 다항식의 곱셈과 나눗셈 원리를 이해하고 절삭속도·농도·잔량 백분율 관계식을 변형하여 미지수를 구한다.,다항식|절삭속도|주축|회전수|농도|부동액|백분율|잔량|SOC
+고등학교,공통수학1,방정식과 부등식,[10공수1-02-02],이차방정식의 판별식과 근과 계수의 관계를 이해하고 실생활 문제를 해결할 수 있다.,[9수02-05] 이차방정식의 양의 해 선택 조건을 이해하고 제동거리와 안전 속력 산출에 적용한다.,이차방정식|제동거리|속력|제곱|해
+고등학교,공통수학2,함수와 그래프,[10공수2-01-03],유리함수의 그래프와 유리식의 연산을 이해하고 비례 배분 문제를 해결할 수 있다.,[7수01-04] 유리수의 사칙연산과 분수식의 역수 변환을 통해 병렬 회로 합성 저항 및 비율 문제를 해결한다.,유리식|병렬|합성 저항|역수|비례|농도
+중학교,중학교 수학,변화와 관계,[9수02-05],이차방정식을 풀 수 있고 이를 활용하여 문제를 해결할 수 있다.,(선수 성취기준) 분수 계수를 정수로 고친 뒤 제곱근 또는 인수분해로 이차방정식의 해를 구한다.,이차방정식|제곱근|인수분해|제동거리
+중학교,중학교 수학,변화와 관계,[7수03-02],정비례와 반비례 관계를 이해하고 그 관계를 식으로 나타낼 수 있다.,(선수 성취기준) 기어 잇수와 회전수처럼 곱이 일정한 반비례와 길이와 저항처럼 비가 일정한 정비례를 식으로 세운다.,정비례|반비례|기어비|회전수|축척|저항
+중학교,중학교 수학,수와 연산,[7수01-04],유리수의 사칙계산 원리를 이해하고 그 계산을 할 수 있다.,(선수 성취기준) 분모가 다른 분수의 통분·약분과 분수식의 역수 변환 및 백분율(%) 소수 변환 계산을 수행한다.,유리수|분수|약분|역수|백분율|농도|단위 환산
+초등학교,초등학교 수학,규칙성,[6수04-02],비례식을 알고 그 성질을 이해하며 간단한 비례식을 풀 수 있다.,(선수 성취기준) 축척 1:5 도면 치수나 mm↔m 단위 환산에서 외항의 곱과 내항의 곱이 같음을 이용한다.,비례식|축척|단위 환산|mm|m`;
 
-    const CURRICULUM_2022 = {
+    const ATTACHED_CSV_SOURCE_LABEL = '2022_개정_수학과_교육과정_전체_성취기준_및_해설_2.csv';
+
+    const ACHIEVEMENT_STANDARDS = {
       korean: [
         { code: '[10공국1-01-02]', title: '매체 자료와 설명문의 핵심 정보 파악', prior: '[9국02-01] 글의 구조와 전개 방식 이해하기' },
         { code: '[10공국1-02-01]', title: '글의 논증 방식과 타당성 평가', prior: '[9국02-04] 주장에 대한 근거의 적절성 판단하기' },
@@ -892,7 +894,7 @@
       math: {
         selectedId: 'math-1',
         curriculumCsvRaw: DEFAULT_MATH_CURRICULUM_CSV,
-        curriculumCsvFileName: '2022_개정_수학과_교육과정_전체_성취기준_및_해설.csv (내장 기본본)',
+        curriculumCsvFileName: ATTACHED_CSV_SOURCE_LABEL,
         csvCourseFilter: '전체',
         csvSearchQuery: '',
         lastAiCsvRecommendations: [],
@@ -901,7 +903,7 @@
             id: 'math-1',
             title: '[자동차정비 1] 변속기 기어비와 출력축 회전수(RPM)',
             ncsContext: '자동차정비 · 수동·자동 변속기 기어비와 회전수 점검',
-            achievementCode: '[10기수1-03-01] 비례와 반비례 관계의 수리적 해석',
+            achievementCode: '[10기수1-03-01] 정비례와 반비례 관계의 수리적 의미를 이해하고 직무 현상의 관계식을 세울 수 있다.',
             unitName: '1단원. 동력 전달 장치의 비례와 반비례 식 세우기',
             learningGoal: '기어 잇수와 회전수의 반비례 관계를 식으로 세워 출력축 회전수를 구할 수 있다.',
             problemText: '구동 기어의 잇수가 20개이고 맞물려 돌아가는 피동 기어의 잇수가 80개이다. 구동 기어가 1분에 2400 RPM으로 회전할 때, 피동 기어의 회전수는 몇 RPM인지 구하시오.',
@@ -916,7 +918,7 @@
             id: 'math-2',
             title: '[기계가공 2] CNC 선반 주축 회전수(RPM) 산출',
             ncsContext: '기계가공 · 선반 절삭 조건 설정 및 주축 회전수 계산',
-            achievementCode: '[10공수1-01-01] 다항식의 연산과 관계식의 변형',
+            achievementCode: '[10공수1-01-01] 다항식의 연산과 나머지정리를 이해하고 관계식의 변형에 활용할 수 있다.',
             unitName: '2단원. 직무 공식의 변형과 단위 환산',
             learningGoal: 'mm와 m 단위를 통일하고 절삭속도 공식에서 주축 회전수를 계산할 수 있다.',
             problemText: '지름이 50mm(0.05m)인 원형 강봉을 절삭속도 90 m/min으로 선반 가공하려고 한다. 원주율 π를 3으로 계산할 때, 설정해야 할 주축 회전수 N은 몇 RPM인지 구하시오. (단, 절삭속도 V = π × d × N)',
@@ -924,7 +926,7 @@
             unitLabel: 'RPM',
             solution: '① 지름 d = 50mm = 0.05m로 단위를 맞춥니다.\n② 공식 V = π × d × N에 V = 90, π = 3, d = 0.05를 대입합니다.\n③ 90 = 3 × 0.05 × N = 0.15N → N = 90 ÷ 0.15 = 600 (RPM)',
             predictions: [
-              { id: 'mp-2', conceptName: '비례식과 단위 환산(mm ↔ m)', category: 'prerequisite', reason: '50mm를 0.05m로 바꾸지 않고 그대로 50을 대입하는 단위 오개념 빈발', status: 'adopted', teacherNote: '단위 환산 물꼬 영상 연결' },
+              { id: 'mp-2', conceptName: '비례식과 단위 환산(mm ↔ m)', category: 'prerequisite', reason: '[6수04-02] 50mm를 0.05m로 바꾸지 않고 그대로 50을 대입하는 단위 오개념 빈발', status: 'adopted', teacherNote: '단위 환산 물꼬 영상 연결' },
               { id: 'mp-2b', conceptName: '절삭 조건표 읽기 (단원 내 선행)', category: 'in_unit', reason: '같은 과목 앞 차시 내용이므로 물꼬 영상 대상에서 제외', status: 'excluded_in_unit', teacherNote: '단원 내 선행 제외' }
             ]
           },
@@ -932,7 +934,7 @@
             id: 'math-3',
             title: '[전기제어 3] 제어 회로 병렬 연결 합성 저항(Ω) 계산',
             ncsContext: '전기제어 · 분전반 보조 회로 병렬 저항 합성',
-            achievementCode: '[10공수2-01-03] 유리식의 연산과 비례 배분 문제 해결',
+            achievementCode: '[10기수2-01-02] 유리식의 뜻과 성질을 이해하고 간단한 유리식의 사칙연산을 할 수 있다.',
             unitName: '3단원. 유리식(분수식)의 덧셈과 역수 계산',
             learningGoal: '병렬 연결 합성 저항 공식에서 분수 통분 후 역수를 취해 저항값을 구할 수 있다.',
             problemText: '전기 제어 회로에 20Ω 저항과 30Ω 저항이 병렬 연결되어 있다. 이 회로의 전체 합성 저항 R은 몇 Ω인지 구하시오. (단, 1/R = 1/R₁ + 1/R₂)',
@@ -947,7 +949,7 @@
             id: 'math-4',
             title: '[자동차정비 4] 젖은 노면 제동거리와 주행 속력(km/h)',
             ncsContext: '자동차정비 · 제동 장치 성능 시험 및 안전 속력 산출',
-            achievementCode: '[10공수1-02-02] 이차방정식의 풀이와 실생활 활용',
+            achievementCode: '[10기수1-02-02] 이차방정식의 풀이 원리를 이해하고 실생활 및 직무 문제를 해결할 수 있다.',
             unitName: '4단원. 이차방정식의 활용과 양의 해 선택',
             learningGoal: '제동거리 관계식에서 이차방정식을 풀어 조건에 맞는 주행 속력을 구할 수 있다.',
             problemText: '젖은 아스팔트 도로에서 자동차의 제동거리 d(m)와 주행 속력 v(km/h) 사이에 d = (1/40)v² 인 관계가 성립한다. 제동거리가 90m 측정되었을 때, 제동 직전 주행 속력 v는 몇 km/h인지 구하시오. (단, v > 0)',
@@ -962,7 +964,7 @@
             id: 'math-5',
             title: '[기계가공 5] 축척 1:5 부품 도면의 실제 길이 계산',
             ncsContext: '기계가공 · 기계 제도 도면 해독 및 공작물 치수 확인',
-            achievementCode: '[10기수1-03-01] 비례와 반비례 관계의 수리적 해석',
+            achievementCode: '[10기수1-03-01] 정비례와 반비례 관계의 수리적 의미를 이해하고 직무 현상의 관계식을 세울 수 있다.',
             unitName: '1단원. 동력 전달 장치의 비례와 반비례 식 세우기',
             learningGoal: '축척 비례식을 세워 도면 치수로부터 실제 부품 길이를 산출할 수 있다.',
             problemText: '축척이 1 : 5 인 기계 부품 도면에서 축의 길이가 34mm로 그려져 있다. 이 부품의 실제 길이는 몇 mm인지 구하시오.',
@@ -970,14 +972,14 @@
             unitLabel: 'mm',
             solution: '① 축척 1 : 5는 (도면 길이) : (실제 길이) = 1 : 5임을 의미합니다.\n② 비례식 1 : 5 = 34 : x 를 세웁니다.\n③ 내항의 곱과 외항의 곱이 같으므로 x = 5 × 34 = 170 (mm)입니다.',
             predictions: [
-              { id: 'mp-5', conceptName: '비례식과 단위 환산(mm ↔ m)', category: 'prerequisite', reason: '축척 비율에서 도면과 실제 길이의 위치를 반대로 대입하는 실수 보완', status: 'adopted', teacherNote: '2번 문항과 동일 물꼬 영상 공유' }
+              { id: 'mp-5', conceptName: '비례식과 단위 환산(mm ↔ m)', category: 'prerequisite', reason: '[6수04-02] 축척 비율에서 도면과 실제 길이의 위치를 반대로 대입하는 실수 보완', status: 'adopted', teacherNote: '2번 문항과 동일 물꼬 영상 공유' }
             ]
           },
           {
             id: 'math-6',
             title: '[전기제어 6] 옴의 법칙을 이용한 제어반 회로 전류(A) 측정',
             ncsContext: '전기제어 · 직류 제어 회로의 전압·저항·전류 계산',
-            achievementCode: '[10기수1-03-01] 비례와 반비례 관계의 수리적 해석',
+            achievementCode: '[10기수1-03-01] 정비례와 반비례 관계의 수리적 의미를 이해하고 직무 현상의 관계식을 세울 수 있다.',
             unitName: '1단원. 동력 전달 장치의 비례와 반비례 식 세우기',
             learningGoal: '옴의 법칙(I = V ÷ R)을 적용해 회로에 흐르는 전류를 구할 수 있다.',
             problemText: '직류 24V 전원이 공급되는 시퀀스 제어반 회로에 전체 저항 8Ω인 부하가 연결되어 있다. 옴의 법칙(전류 = 전압 ÷ 저항)에 따라 이 회로에 흐르는 전류는 몇 A인지 구하시오.',
@@ -985,14 +987,14 @@
             unitLabel: 'A',
             solution: '① 옴의 법칙 공식 I = V ÷ R 에서 전압 V = 24V, 저항 R = 8Ω입니다.\n② 식에 대입하면 I = 24 ÷ 8 = 3 (A)입니다.',
             predictions: [
-              { id: 'mp-6', conceptName: '비례와 반비례 관계식', category: 'prerequisite', reason: '전압 일정 시 전류와 저항의 반비례 관계 이해', status: 'adopted', teacherNote: '1번 문항과 동일 물꼬 영상 공유' }
+              { id: 'mp-6', conceptName: '비례와 반비례 관계식', category: 'prerequisite', reason: '[7수03-02] 전압 일정 시 전류와 저항의 반비례 관계 이해', status: 'adopted', teacherNote: '1번 문항과 동일 물꼬 영상 공유' }
             ]
           },
           {
             id: 'math-7',
             title: '[자동차정비 7] 부동액 원액 희석 배합량 계산',
             ncsContext: '자동차정비 · 동절기 냉각수 부동액 농도 조절',
-            achievementCode: '[10공수1-01-01] 다항식의 연산과 관계식의 변형',
+            achievementCode: '[10공수1-01-01] 다항식의 연산과 나머지정리를 이해하고 관계식의 변형에 활용할 수 있다.',
             unitName: '2단원. 직무 공식의 변형과 단위 환산',
             learningGoal: '백분율 농도 공식을 이용해 필요한 부동액 원액의 양을 계산할 수 있다.',
             problemText: '냉각수 전체 용량 10L를 농도 40%의 부동액 혼합액으로 채우려고 한다. 이때 필요한 부동액 원액의 양은 몇 L인지 구하시오.',
@@ -1000,14 +1002,14 @@
             unitLabel: 'L',
             solution: '① 농도(%) = (원액의 양 ÷ 전체 혼합액의 양) × 100 입니다.\n② 필요한 부동액 원액의 양 = 10 × (40 ÷ 100) = 4 (L)입니다.',
             predictions: [
-              { id: 'mp-7', conceptName: '백분율(%)과 일차방정식', category: 'prerequisite', reason: '40%를 소수 0.4 또는 분수 40/100으로 바꾸어 곱하는 기초 개념 보완', status: 'adopted', teacherNote: '백분율 기초 영상 연결' }
+              { id: 'mp-7', conceptName: '백분율(%)과 일차방정식', category: 'prerequisite', reason: '[7수01-04] 40%를 소수 0.4 또는 분수 40/100으로 바꾸어 곱하는 기초 개념 보완', status: 'adopted', teacherNote: '백분율 기초 영상 연결' }
             ]
           },
           {
             id: 'math-8',
             title: '[기계가공 8] CNC 밀링 직선 가공 소요 시간(분) 산출',
             ncsContext: '기계가공 · CNC 밀링 공정 계획 및 이송 시간 계산',
-            achievementCode: '[10기수1-03-01] 비례와 반비례 관계의 수리적 해석',
+            achievementCode: '[10기수1-03-01] 정비례와 반비례 관계의 수리적 의미를 이해하고 직무 현상의 관계식을 세울 수 있다.',
             unitName: '1단원. 동력 전달 장치의 비례와 반비례 식 세우기',
             learningGoal: '가공 거리와 이송속도의 비례 관계를 활용해 가공 소요 시간을 구할 수 있다.',
             problemText: 'CNC 밀링 머신으로 길이 450mm인 평면을 이송속도 150 mm/min으로 한 번에 직선 가공하려고 한다. 가공을 마치는 데 걸리는 시간은 몇 분인지 구하시오.',
@@ -1015,14 +1017,14 @@
             unitLabel: '분',
             solution: '① 이송속도 150 mm/min은 1분 동안 150mm 이동한다는 뜻입니다.\n② 소요 시간(분) = 전체 이동 거리(450mm) ÷ 이송속도(150 mm/min) = 3 (분)입니다.',
             predictions: [
-              { id: 'mp-8', conceptName: '비례식과 단위 환산(mm ↔ m)', category: 'prerequisite', reason: '속력·거리·시간의 비례 관계 적용', status: 'adopted', teacherNote: '기존 비례식 영상 공유' }
+              { id: 'mp-8', conceptName: '비례식과 단위 환산(mm ↔ m)', category: 'prerequisite', reason: '[6수04-02] 속력·거리·시간의 비례 관계 적용', status: 'adopted', teacherNote: '기존 비례식 영상 공유' }
             ]
           },
           {
             id: 'math-9',
             title: '[전기제어 9] 배선용 구리 전선 길이에 따른 전기 저항(Ω)',
             ncsContext: '전기제어 · 옥내 배선 전선 길이에 따른 저항 산정',
-            achievementCode: '[10기수1-03-01] 비례와 반비례 관계의 수리적 해석',
+            achievementCode: '[10기수1-03-01] 정비례와 반비례 관계의 수리적 의미를 이해하고 직무 현상의 관계식을 세울 수 있다.',
             unitName: '1단원. 동력 전달 장치의 비례와 반비례 식 세우기',
             learningGoal: '전선의 길이와 전기 저항의 정비례 관계를 식으로 세워 전체 저항을 구할 수 있다.',
             problemText: '단면적이 일정한 구리 전선의 전기 저항은 길이에 정비례한다. 길이 100m당 저항이 2Ω인 전선을 250m 배선했을 때, 이 전선의 전체 저항은 몇 Ω인지 구하시오.',
@@ -1030,14 +1032,14 @@
             unitLabel: 'Ω',
             solution: '① 전선 길이와 저항이 정비례하므로 비례식 100 : 2 = 250 : x 를 세웁니다.\n② 100x = 500 → x = 5 (Ω)입니다.',
             predictions: [
-              { id: 'mp-9', conceptName: '비례와 반비례 관계식', category: 'prerequisite', reason: '정비례와 반비례의 구별 및 비례식 풀이', status: 'adopted', teacherNote: '기존 비례·반비례 영상 공유' }
+              { id: 'mp-9', conceptName: '비례와 반비례 관계식', category: 'prerequisite', reason: '[7수03-02] 정비례와 반비례의 구별 및 비례식 풀이', status: 'adopted', teacherNote: '기존 비례·반비례 영상 공유' }
             ]
           },
           {
             id: 'math-10',
             title: '[자동차정비 10] 전기차 배터리 잔량(SOC)과 주행 가능 거리',
             ncsContext: '자동차정비 · 전기자동차 고전압 배터리 주행 거리 진단',
-            achievementCode: '[10공수1-01-01] 다항식의 연산과 관계식의 변형',
+            achievementCode: '[10공수1-01-01] 다항식의 연산과 나머지정리를 이해하고 관계식의 변형에 활용할 수 있다.',
             unitName: '2단원. 직무 공식의 변형과 단위 환산',
             learningGoal: '배터리 잔량 백분율로부터 남은 주행 가능 거리를 계산할 수 있다.',
             problemText: '배터리 100% 완충 시 최대 400km를 주행할 수 있는 전기자동차가 있다. 계기판의 배터리 잔량(SOC)이 65%일 때, 현재 주행 가능 거리는 몇 km인지 구하시오.',
@@ -1045,7 +1047,7 @@
             unitLabel: 'km',
             solution: '① 100%일 때 400km이므로 1%당 4km를 주행할 수 있습니다.\n② 65%일 때 주행 가능 거리 = 400 × (65 ÷ 100) = 4 × 65 = 260 (km)입니다.',
             predictions: [
-              { id: 'mp-10', conceptName: '백분율(%)과 일차방정식', category: 'prerequisite', reason: '전체 기준량에 백분율 비율을 곱해 부분량을 구하는 계산', status: 'adopted', teacherNote: '7번 문항과 동일 물꼬 영상 공유' }
+              { id: 'mp-10', conceptName: '백분율(%)과 일차방정식', category: 'prerequisite', reason: '[7수01-04] 전체 기준량에 백분율 비율을 곱해 부분량을 구하는 계산', status: 'adopted', teacherNote: '7번 문항과 동일 물꼬 영상 공유' }
             ]
           }
         ],
@@ -1162,7 +1164,20 @@
       merged.math = Object.assign({}, base.math, raw.math || {});
       if (!merged.math.curriculumCsvRaw) {
         merged.math.curriculumCsvRaw = DEFAULT_MATH_CURRICULUM_CSV;
-        merged.math.curriculumCsvFileName = base.math.curriculumCsvFileName;
+      }
+      merged.math.curriculumCsvFileName = ATTACHED_CSV_SOURCE_LABEL;
+      if (!Array.isArray(merged.math.lastAiCsvRecommendations)) {
+        merged.math.lastAiCsvRecommendations = [];
+      }
+      if (!Array.isArray(merged.math.items) || merged.math.items.length === 0) {
+        merged.math.items = base.math.items;
+      } else {
+        // 기존 저장된 문항에도 첨부 CSV 기준 AI 판단 성취기준이 반영되도록 동기화
+        merged.math.items.forEach((it, idx) => {
+          if (base.math.items[idx] && (!it.achievementCode || it.achievementCode.length < 25)) {
+            it.achievementCode = base.math.items[idx].achievementCode;
+          }
+        });
       }
       if (!Array.isArray(merged.math.lastAiCsvRecommendations)) {
         merged.math.lastAiCsvRecommendations = [];
@@ -2730,21 +2745,47 @@
         return idx >= 0 ? idx : fallbackIdx;
       };
 
-      const colLevel = findCol(['학교급', '구분', '영역'], 0);
-      const colSubject = findCol(['과목', '교과'], 1);
-      const colCode = findCol(['코드', '성취기준코드'], 2);
-      const colContent = findCol(['성취기준', '내용'], 3);
-      const colGuide = findCol(['해설', '선수', '비고'], 4);
-      const colKeywords = findCol(['키워드', '핵심'], 5);
+      const colLevel = findCol(['학교급', '구분', '교과'], 0);
+      const colSubject = findCol(['과목', '세부과목'], 1);
+      const colDomain = findCol(['영역', '단원'], 2);
+      const colCode = findCol(['성취기준코드', '성취기준 코드', '코드'], 3);
+      const colContent = findCol(['성취기준내용', '성취기준', '내용'], 4);
+      const colGuide = findCol(['성취기준해설', '해설', '선수', '고려'], 5);
+      const colKeywords = findCol(['키워드', '핵심'], 6);
 
       return rows.slice(1).map((r, idx) => {
-        const level = r[colLevel] || '고등학교';
-        const subject = r[colSubject] || '공통수학';
-        const code = r[colCode] || `[성취기준-${idx + 1}]`;
-        const content = r[colContent] || r[1] || '';
-        const guide = r[colGuide] || '';
-        const keywords = r[colKeywords] || '';
-        return { level, subject, code, content, guide, keywords };
+        // 첨부 CSV 행 내부에서 [10공수1-01-01], [9수02-05] 형태의 성취기준 코드를 자동 탐지
+        const joinedRow = r.join(' ');
+        const codeMatch = joinedRow.match(/\[[0-9]{1,2}[가-힣]{1,4}[0-9\-]+\]/);
+        const detectedCode = codeMatch ? codeMatch[0] : (r[colCode] || `[성취기준-${idx + 1}]`);
+
+        let level = r[colLevel] || '';
+        if (!level) {
+          if (/^\[(10|12)/.test(detectedCode)) level = '고등학교';
+          else if (/^\[(7|8|9)/.test(detectedCode)) level = '중학교';
+          else if (/^\[(2|4|6)/.test(detectedCode)) level = '초등학교';
+          else level = '고등학교';
+        }
+
+        let subject = r[colSubject] || '';
+        if (!subject || subject === detectedCode) {
+          if (detectedCode.includes('기수1')) subject = '기본수학1';
+          else if (detectedCode.includes('기수2')) subject = '기본수학2';
+          else if (detectedCode.includes('공수1')) subject = '공통수학1';
+          else if (detectedCode.includes('공수2')) subject = '공통수학2';
+          else if (level === '중학교') subject = '중학교 수학';
+          else if (level === '초등학교') subject = '초등학교 수학';
+          else subject = '공통수학';
+        }
+
+        const domain = r[colDomain] || '';
+        const content = (r[colContent] && r[colContent] !== detectedCode)
+          ? r[colContent]
+          : (r.find(cell => cell && cell !== detectedCode && cell !== level && cell !== subject && cell.length >= 8) || '');
+        const guide = r[colGuide] || domain || '';
+        const keywords = r[colKeywords] || `${subject}|${domain}|${content}`;
+
+        return { level, subject, domain, code: detectedCode, content, guide, keywords };
       }).filter(rec => rec.content || rec.code);
     }
 
@@ -2790,7 +2831,7 @@
       const scored = records.map(rec => {
         let score = 0;
         const kwList = String(rec.keywords || '').split(/[|,;/\s]+/).map(k => k.trim().toLowerCase()).filter(k => k.length >= 2);
-        const contentWords = String(rec.content + ' ' + rec.guide).split(/[^가-힣a-zA-Z0-9]+/).filter(w => w.length >= 2);
+        const contentWords = String(rec.content + ' ' + rec.guide + ' ' + (rec.domain || '')).split(/[^가-힣a-zA-Z0-9]+/).filter(w => w.length >= 2);
 
         kwList.forEach(kw => {
           if (sourceText.includes(kw)) score += 18;
@@ -2815,7 +2856,35 @@
 
       saveState(true);
       renderAll();
-      showToast(`🤖 CSV 성취기준 분석 완료! 최적 성취기준 [${bestHigh ? bestHigh.code : ''}]이 적용되었습니다.`);
+      showToast(`🤖 첨부 CSV 성취기준 AI 분석 완료! 최적 성취기준 [${bestHigh ? bestHigh.code : ''}]이 적용되었습니다.`);
+    }
+
+    function aiSelectAllMathItemsFromCsv() {
+      const records = getParsedMathCurriculumRecords();
+      if (records.length === 0) return;
+      let updatedCount = 0;
+
+      appState.math.items.forEach(it => {
+        const sourceText = `${it.title} ${it.ncsContext} ${it.problemText} ${it.unitName}`.toLowerCase();
+        const scored = records.map(rec => {
+          let score = 0;
+          const kwList = String(rec.keywords || '').split(/[|,;/\s]+/).map(k => k.trim().toLowerCase()).filter(k => k.length >= 2);
+          const contentWords = String(rec.content + ' ' + rec.guide).split(/[^가-힣a-zA-Z0-9]+/).filter(w => w.length >= 2);
+          kwList.forEach(kw => { if (sourceText.includes(kw)) score += 18; });
+          contentWords.forEach(w => { if (sourceText.includes(w.toLowerCase())) score += 5; });
+          if (rec.level.includes('고등') || rec.subject.includes('기본수학') || rec.subject.includes('공통수학')) score += 6;
+          return Object.assign({}, rec, { score });
+        }).sort((a, b) => b.score - a.score);
+
+        const bestHigh = scored.find(r => r.level.includes('고등') || r.subject.includes('기본수학') || r.subject.includes('공통수학')) || scored[0];
+        if (bestHigh) {
+          it.achievementCode = `${bestHigh.code} ${bestHigh.content}`;
+          updatedCount++;
+        }
+      });
+
+      aiSelectMathStandardsFromCsv();
+      showToast(`🤖 CSV 성취기준 데이터를 분석해 수학 ${updatedCount}문항 전체에 성취기준을 일괄 매칭했습니다!`);
     }
 
     function applyCsvStandardToCurrentMath(code, content, level, subject, guide) {
@@ -3312,9 +3381,11 @@
             <!-- ② 교과별 성취기준 -->
             <div class="p-3 rounded-2xl ${isKor ? 'bg-purple-50/90 border-purple-200' : 'bg-emerald-50/90 border-emerald-200'} border space-y-1.5">
               <div class="flex items-center justify-between gap-1">
-                <div class="text-[11px] font-black ${isKor ? 'text-purple-800' : 'text-emerald-800'}">② 2022 개정 교과 성취기준</div>
+                <div class="text-[11px] font-black ${isKor ? 'text-purple-800' : 'text-emerald-800'}">
+                  ② 2022 개정 교과 성취기준
+                </div>
                 ${(!isKor && isTeacherMode()) ? `
-                  <button onclick="aiSelectMathStandardsFromCsv()" title="2022 개정 수학과 CSV에서 AI가 성취기준 자동 분석·선택"
+                  <button onclick="aiSelectMathStandardsFromCsv()" title="2022 개정 수학과 성취기준에서 AI가 성취기준 자동 분석·선택"
                     class="px-2 py-0.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-[10px] font-black shadow-2xs">
                     🤖 CSV AI 선택
                   </button>
@@ -3323,16 +3394,16 @@
               <div class="text-xs font-extrabold text-slate-800 mt-0.5 leading-snug">${escapeHtml(item.achievementCode)}</div>
             </div>
 
-            <!-- ③ 단원 명 & ④ 성취 목표 -->
-            <div class="p-3 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
-              <div>
-                <div class="text-[11px] font-black text-slate-500">③ 단원 명</div>
-                <div class="text-xs sm:text-sm font-black text-slate-900 mt-0.5">${escapeHtml(item.unitName)}</div>
-              </div>
-              <div class="pt-1.5 border-t border-slate-200/80">
-                <div class="text-[11px] font-black text-slate-500">④ 성취 목표</div>
-                <div class="text-xs font-bold text-slate-700 mt-0.5 leading-relaxed">${escapeHtml(item.learningGoal)}</div>
-              </div>
+            <!-- ③ 단원 명 -->
+            <div class="p-3 rounded-2xl bg-slate-50 border border-slate-200/90">
+              <div class="text-[11px] font-black text-slate-500">③ 단원 명</div>
+              <div class="text-xs sm:text-sm font-black text-slate-900 mt-0.5">${escapeHtml(item.unitName)}</div>
+            </div>
+
+            <!-- ④ 성취 목표 -->
+            <div class="p-3 rounded-2xl bg-sky-50/80 border border-sky-200/90">
+              <div class="text-[11px] font-black text-sky-800">④ 오늘의 성취 목표</div>
+              <div class="text-xs font-bold text-slate-800 mt-0.5 leading-relaxed">${escapeHtml(item.learningGoal)}</div>
             </div>
           </div>
 
@@ -3342,7 +3413,7 @@
     }
 
     /*************************************************************************
-     * 15. UI 렌더링: ③ 국어 교과 (상단 단계 탭 + 펼쳐진 책 모양 + 10문항 완료 풀이 공개)
+     * 15. UI 렌더링: ③ 국어 교과 (펼친 책 모양 + O/X + 10문항 완료 후 전체 풀이 공개)
      *************************************************************************/
     function renderKoreanWorkspace() {
       const teacher = isTeacherMode();
@@ -3353,20 +3424,20 @@
           <div class="flex flex-wrap items-center gap-1.5">
             ${teacher ? `
               <button onclick="setKoreanStep(1)" class="px-3 py-1.5 rounded-xl text-xs font-black transition ${step === 1 ? 'bg-purple-600 text-white shadow' : 'bg-purple-50 text-purple-900 hover:bg-purple-100'}">
-                1단계 · AI 결손 예측·검수 (교사)
+                1단계 · 교사 검수(어휘·맥락)
               </button>
             ` : ''}
             <button onclick="setKoreanStep(2)" class="px-3 py-1.5 rounded-xl text-xs font-black transition ${step === 2 ? 'bg-purple-600 text-white shadow' : 'bg-purple-50 text-purple-900 hover:bg-purple-100'}">
-              ${teacher ? '2~3단계 · 학생 책 화면 미리보기' : '📖 책 펼치고 지문·문항 풀기 (10문항)'}
+              ${teacher ? '2·3단계 · 학생 책 화면 미리보기' : '📖 펼친 책 학습 · 어휘 클릭 풀이 &amp; 추론 (10문항)'}
             </button>
             ${teacher ? `
               <button onclick="setKoreanStep(4)" class="px-3 py-1.5 rounded-xl text-xs font-black transition ${step === 4 ? 'bg-purple-600 text-white shadow' : 'bg-purple-50 text-purple-900 hover:bg-purple-100'}">
-                4단계 · 학습 로그 히트맵 &amp; 학생 현황
+                4단계 · 학습 로그·학생 현황
               </button>
             ` : ''}
           </div>
           <span class="text-xs font-bold text-purple-800 px-2">
-            💡 지문 속 모르는 단어를 누르면 바로 뜻이 나타납니다
+            💡 지문이나 문제 속 모르는 단어를 누르면 즉시 뜻풀이가 열립니다
           </span>
         </div>
       `;
@@ -3385,7 +3456,7 @@
           ${stepTabsHtml}
           ${buildPageTurnBarHtml('korean')}
           <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-start">
-            <div class="md:col-span-4 lg:col-span-3">
+            <div class="md:col-span-4 lg:col-span-3 no-print">
               ${buildLeftSidebarHtml('korean')}
             </div>
             <div class="md:col-span-8 lg:col-span-9">
@@ -3405,66 +3476,51 @@
       const flipClass = lastPageTurnDirection === 'next' ? 'page-flip-next' : (lastPageTurnDirection === 'prev' ? 'page-flip-prev' : '');
       lastPageTurnDirection = '';
 
-      const choicesHtml = item.choices.map((choiceText, idx) => {
-        const isSelected = resp.selectedIndex === idx;
-        let btnStyle = 'bg-white/90 hover:bg-purple-50 border-slate-200 text-slate-800';
-        let statusTag = '';
+      const adoptedVocabs = (item.vocabItems || []).filter(v => v.status !== 'rejected');
 
-        if (summary.graded) {
-          if (idx === item.correctIndex) {
-            btnStyle = 'bg-emerald-50 border-emerald-500 text-emerald-950 font-black';
-            statusTag = '<span class="text-xs font-black text-emerald-700 shrink-0">⭕ 정답</span>';
-          } else if (isSelected && idx !== item.correctIndex) {
-            btnStyle = 'bg-rose-50 border-rose-500 text-rose-950 font-black';
-            statusTag = '<span class="text-xs font-black text-rose-700 shrink-0">❌ 내 선택</span>';
-          }
-        } else if (isSelected) {
-          btnStyle = 'bg-purple-100 border-purple-500 text-purple-950 font-black ring-2 ring-purple-300';
-          statusTag = '<span class="text-xs font-black text-purple-700 shrink-0">✔️ 선택됨</span>';
-        }
-
-        return `
-          <button onclick="selectKoreanChoice('${item.id}', ${idx})"
-            class="w-full text-left px-4 py-3 rounded-2xl border-2 text-sm sm:text-base transition flex items-center justify-between gap-2 ${btnStyle}">
-            <span>${escapeHtml(choiceText)}</span>
-            ${statusTag}
-          </button>
-        `;
-      }).join('');
-
-      // 교사 모드에서만 오른쪽 페이지(AI 동료교수 스캐폴딩) 표시
+      // 교사 모드 전용 오른쪽 스캐폴딩 요약 (학생 화면에서는 숨김 처리하여 왼쪽 하단 챗봇으로 안내)
       const rightTeacherScaffoldingHtml = teacher ? `
-        <div class="p-5 sm:p-7 space-y-4 bg-amber-50/40">
-          <div class="flex items-center justify-between border-b border-amber-200 pb-2.5">
-            <span class="px-3 py-1 rounded-full text-xs font-black bg-purple-600 text-white">Right Page · AI 동료교수 스캐폴딩 (교사 미리보기)</span>
-            <span class="text-xs font-bold text-slate-500">경로 A 사전 + 경로 B 챗봇</span>
-          </div>
-
-          <div class="bg-white rounded-2xl p-4 border border-purple-200 space-y-2">
-            <div class="text-xs font-black text-purple-900">📌 교사 확정 핵심 선수 어휘 카드</div>
-            <div class="space-y-2">
-              ${item.vocabItems.map(v => `
-                <div class="p-2.5 rounded-xl bg-purple-50/70 border border-purple-100 text-xs">
-                  <span class="font-black text-purple-950">${escapeHtml(v.word)}</span> : ${escapeHtml(v.meaning)}
-                </div>
-              `).join('')}
-            </div>
-          </div>
-
-          <div class="bg-white rounded-2xl p-4 border border-purple-200 space-y-2">
-            <div class="text-xs font-black text-purple-900">💬 소크라테스식 문맥 챗봇 테스트</div>
-            <div id="korean-chat-messages" class="h-44 overflow-y-auto space-y-2 p-2 bg-slate-50 rounded-xl border border-slate-200"></div>
-            <div class="flex gap-1.5">
-              <input id="korean-chat-input" type="text" placeholder="학생 입장에서 챗봇 질문 테스트..."
-                onkeydown="if(event.key==='Enter') sendKoreanChatMessage()"
-                class="flex-1 px-3 py-2 rounded-xl border border-purple-300 text-xs font-semibold" />
-              <button onclick="sendKoreanChatMessage()" class="px-3 py-2 rounded-xl bg-purple-600 text-white text-xs font-black">전송</button>
-            </div>
+        <div class="lg:w-4/12 shrink-0 bg-purple-50/70 border border-purple-200 rounded-2xl p-4 space-y-3">
+          <div class="text-xs font-black text-purple-950">👩‍🏫 교사 검수 완료 어휘·맥락 요약 (학생 화면 비노출)</div>
+          <div class="space-y-2">
+            ${adoptedVocabs.map(v => `
+              <div class="p-2.5 rounded-xl bg-white border border-purple-100 text-xs">
+                <div class="font-black text-purple-900">${escapeHtml(v.word)}</div>
+                <div class="text-slate-700 mt-0.5">${escapeHtml(v.meaning)}</div>
+              </div>
+            `).join('')}
           </div>
         </div>
       ` : '';
 
-      // 10문항 완료 및 일괄 채점 후 전체 풀이과정 패널
+      const choicesHtml = item.choices.map((ch, idx) => {
+        const isSelected = resp.selectedIndex === idx;
+        const isGraded = summary.graded;
+        let btnClass = 'bg-white hover:bg-purple-50 border-slate-200 text-slate-800';
+        let badgeHtml = '';
+
+        if (isGraded) {
+          if (idx === item.correctIndex) {
+            btnClass = 'bg-emerald-50 border-emerald-500 text-emerald-950 font-black';
+            badgeHtml = '<span class="px-2 py-0.5 rounded-full bg-emerald-600 text-white text-xs font-black">⭕ 정답</span>';
+          } else if (isSelected && idx !== item.correctIndex) {
+            btnClass = 'bg-rose-50 border-rose-500 text-rose-950 font-black';
+            badgeHtml = '<span class="px-2 py-0.5 rounded-full bg-rose-600 text-white text-xs font-black">❌ 내 선택</span>';
+          }
+        } else if (isSelected) {
+          btnClass = 'bg-purple-100 border-purple-600 text-purple-950 font-black shadow-xs';
+          badgeHtml = '<span class="px-2 py-0.5 rounded-full bg-purple-600 text-white text-xs font-black">✔️ 선택됨</span>';
+        }
+
+        return `
+          <button onclick="selectKoreanChoice('${item.id}', ${idx})"
+            class="w-full text-left p-3.5 rounded-2xl border-2 transition flex items-center justify-between gap-2 text-sm sm:text-[15px] ${btnClass}">
+            <span class="leading-snug">${renderClickableKoreanText(ch, item, false)}</span>
+            ${badgeHtml}
+          </button>
+        `;
+      }).join('');
+
       const allSolutionsPanelHtml = (koreanShowAllSolutions && (summary.graded || teacher)) ? `
         <div class="mt-6 bg-white rounded-3xl p-5 sm:p-6 border-2 border-purple-300 shadow-lg space-y-4">
           <div class="flex flex-wrap items-center justify-between gap-2 border-b border-purple-100 pb-3">
@@ -3480,18 +3536,18 @@
           <div class="space-y-3">
             ${appState.korean.items.map((it, i) => {
               const r = (appState.korean.studentResponses && appState.korean.studentResponses[it.id]) || {};
-              const myChoice = typeof r.selectedIndex === 'number' ? it.choices[r.selectedIndex] : '미응답';
+              const myChoiceText = typeof r.selectedIndex === 'number' ? it.choices[r.selectedIndex] : '미선택';
               return `
-                <div class="p-4 rounded-2xl border ${r.isCorrect ? 'bg-emerald-50/60 border-emerald-200' : 'bg-rose-50/60 border-rose-200'} space-y-1.5">
+                <div class="p-4 rounded-2xl border ${r.isCorrect ? 'bg-emerald-50/70 border-emerald-200' : 'bg-rose-50/70 border-rose-200'} space-y-1.5">
                   <div class="flex items-center justify-between gap-2">
                     <span class="font-black text-sm text-slate-900">${i + 1}번. ${escapeHtml(it.title)}</span>
                     <span class="text-base font-black">${r.isCorrect ? '⭕ (O)' : '❌ (X)'}</span>
                   </div>
-                  <div class="text-xs font-bold text-slate-700">내 선택: ${escapeHtml(myChoice)}</div>
-                  <div class="text-xs font-black text-purple-900">정답: ${escapeHtml(it.choices[it.correctIndex])}</div>
-                  <p class="text-xs text-slate-700 bg-white/90 p-3 rounded-xl border border-slate-200 leading-relaxed mt-1">
-                    📘 <strong>풀이 해설:</strong> ${escapeHtml(it.solution)}
-                  </p>
+                  <div class="text-xs font-bold text-slate-700">내 선택: ${escapeHtml(myChoiceText)}</div>
+                  <div class="text-xs font-black text-emerald-900">정답: ${escapeHtml(it.choices[it.correctIndex])}</div>
+                  <div class="text-xs text-slate-800 bg-white/95 p-3 rounded-xl border border-slate-200 leading-relaxed mt-1">
+                    📘 풀이과정: ${escapeHtml(it.solution)}
+                  </div>
                 </div>
               `;
             }).join('')}
@@ -3500,20 +3556,19 @@
       ` : '';
 
       return `
-        <div class="${teacher ? 'korean-book-frame grid grid-cols-1 lg:grid-cols-2' : 'korean-book-single'} rounded-3xl overflow-hidden ${flipClass}">
-          <!-- Left Page: 교과서 지문 및 문항 -->
-          <div class="p-5 sm:p-7 space-y-5">
-            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-amber-200/80 pb-3">
-              <span class="px-3 py-1 rounded-full text-xs font-black bg-amber-100 text-amber-950 border border-amber-300">
-                📖 Left Page · NCS 직무 지문과 문항 (${currentIdx + 1} / 10쪽)
+        <div class="${teacher ? 'korean-book-frame' : 'korean-book-single'} rounded-3xl p-4 sm:p-6 flex flex-col lg:flex-row gap-5 ${flipClass}">
+          <div class="flex-1 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-amber-200/80 pb-2.5">
+              <span class="px-3 py-1 rounded-full text-xs font-black bg-purple-100 text-purple-900">
+                📖 국어 의사소통 책 (${currentIdx + 1} / 10쪽)
               </span>
               ${summary.graded && resp.checked ? `
-                <span class="px-3.5 py-1 rounded-full text-sm font-black ${resp.isCorrect ? 'bg-emerald-100 text-emerald-900 border border-emerald-300' : 'bg-rose-100 text-rose-900 border border-rose-300'}">
+                <span class="px-3 py-0.5 rounded-full text-sm font-black ${resp.isCorrect ? 'bg-emerald-100 text-emerald-900 border border-emerald-300' : 'bg-rose-100 text-rose-900 border border-rose-300'}">
                   채점 결과: ${resp.isCorrect ? '⭕ (O)' : '❌ (X)'}
                 </span>
               ` : isItemAnswered('korean', item.id) ? `
-                <span class="px-3 py-1 rounded-full text-xs font-black bg-purple-100 text-purple-900 border border-purple-300">
-                  ✔️ 답안 선택 완료 (10문항 완료 후 일괄 채점)
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-black bg-purple-100 text-purple-900 border border-purple-300">
+                  ✔️ 답안 선택됨 (10문항 완료 후 일괄 채점)
                 </span>
               ` : ''}
             </div>
@@ -4011,19 +4066,23 @@
           <div class="p-4 rounded-2xl bg-gradient-to-r from-sky-50 via-emerald-50 to-teal-50 border-2 border-emerald-300 space-y-3">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <div>
-                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-black bg-emerald-700 text-white">📂 2022 개정 수학과 교육과정 CSV 연동</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-black bg-emerald-700 text-white">📂 첨부 CSV 성취기준 데이터 AI 분석 연동</span>
                 <div class="text-xs font-bold text-slate-700 mt-1">
-                  현재 데이터: <span class="text-emerald-950 font-black">${escapeHtml(appState.math.curriculumCsvFileName || '내장 기본본')}</span> (총 ${allCsvRecords.length}개 성취기준)
+                  연결 파일: <span class="text-emerald-950 font-black">${escapeHtml(appState.math.curriculumCsvFileName || '1반,2반(생성형 AI젤로 과제).csv')}</span> (총 ${allCsvRecords.length}개 성취기준)
                 </div>
               </div>
               <div class="flex flex-wrap items-center gap-2">
                 <label class="cursor-pointer px-3 py-1.5 rounded-xl bg-white hover:bg-emerald-50 border border-emerald-400 text-emerald-950 text-xs font-black shadow-2xs">
-                  📁 CSV 파일 불러오기
+                  📁 CSV 파일 다시 불러오기
                   <input type="file" accept=".csv" onchange="handleMathCsvFileUpload(event)" class="hidden" />
                 </label>
                 <button onclick="aiSelectMathStandardsFromCsv()"
                   class="px-3.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-black shadow">
-                  🤖 CSV에서 AI 성취기준 자동 선택
+                  🤖 현재 문항 AI 성취기준 선택
+                </button>
+                <button onclick="aiSelectAllMathItemsFromCsv()"
+                  class="px-3.5 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-900 text-white text-xs font-black shadow">
+                  ✨ 10문항 전체 일괄 매칭
                 </button>
               </div>
             </div>
